@@ -16,7 +16,7 @@
 const PROJECTS = [
   { title:"전북 생태관광 교류방문", area:"알림과 협력",
     summary:"고창 갯벌·운곡습지 현장과 전북생태관광육성지원센터를 찾아 운영 사례를 배우고, 두 센터가 생태관광 활성화 교류 및 업무협약을 맺었습니다(11월 26~27일).",
-    status:"ongoing", url:"projects/jeonbuk-exchange-2026/",
+    status:"done", url:"projects/jeonbuk-exchange-2026/",
     thumb:"projects/jeonbuk-exchange-2026/thumb.jpg", alt:"업무협약 체결식 현수막 앞에서 협약서를 든 두 센터 단체 사진", owner:"센터", ownerNote:"센터 국내 교류 사업(2026 전북 생태관광 교류방문 계획안)" },
 
   { title:"2026 생태관광 합동워크숍 — 생태관광지원센터 10주년 기념 「생태관광인의 날」", area:"알림과 협력",
