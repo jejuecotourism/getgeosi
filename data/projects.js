@@ -32,7 +32,7 @@ const PROJECTS = [
   { title:"오조리 마을 해설 자료 제작", area:"마을과 주민",
     summary:"오조리 어르신들이 들려주는 옛 바다 이야기를 기록해 마을 해설 자료로 만듭니다.",
     status:"ongoing", url:"",
-    links:[ { label:"기획안 보기", url:"projects/ozori-book-plan/" }, { label:"채록 검수 보기", url:"projects/ozori-review/" } ],
+    links:[ { label:"영상 보기", url:"projects/ozori-video/" }, { label:"기획안 보기", url:"projects/ozori-book-plan/" }, { label:"채록 검수 보기", url:"projects/ozori-review/" } ],
     thumb:"assets/projects/ozori_pogu_thumbnail.jpg", alt:"오조리 내해에서 떼배에 앉아 있는 사람을 찍은 흑백 옛 사진", locked:true, owner:"협회", ownerNote:"해양보호구역 사업, 협회 명의" },
 
   { title:"해양생물 모니터링", area:"조사와 연구",
