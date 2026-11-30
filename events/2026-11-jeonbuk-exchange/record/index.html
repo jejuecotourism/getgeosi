@@ -24,6 +24,15 @@
 .rv-photos figure{margin:0;background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden}
 .rv-photos img{display:block;width:100%;aspect-ratio:3/2;object-fit:cover}
 .rv-photos figcaption{padding:10px 12px;font-size:.92rem}
+.rv-gh{margin:26px 0 0;font-size:1.05rem}
+.rv-photos.rv-sm{grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}
+.rv-photos.rv-sm figcaption{padding:7px 9px;font-size:.84rem;line-height:1.35}
+.rv-lbx{position:fixed;inset:0;z-index:999;background:rgba(0,0,0,.92);display:none;align-items:center;justify-content:center;flex-direction:column;padding:12px}
+.rv-lbx.on{display:flex}
+.rv-lbx img{max-width:100%;max-height:82vh;object-fit:contain}
+.rv-lbx p{color:#fff;margin:10px 0 0;font-size:.95rem;text-align:center}
+.rv-lbx button{position:absolute;background:rgba(255,255,255,.15);color:#fff;border:0;border-radius:999px;width:44px;height:44px;font-size:1.4rem;cursor:pointer}
+.rv-lbx .x{top:12px;right:12px}.rv-lbx .pv{left:8px;top:50%}.rv-lbx .nx{right:8px;top:50%}
 .rv-video{position:relative;aspect-ratio:16/9;background:#000;border-radius:14px;overflow:hidden;margin-top:6px}
 .rv-video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
 .rv-hero{margin-top:6px;border-radius:14px;overflow:hidden}
@@ -167,12 +176,12 @@
       <p>생태관광지·마을과의 관계, 홍보와 콘텐츠, 성과를 기록하고 나누는 방법, 앞으로의 협력 방안을 이야기했습니다. 끝으로 제주는 해양보호구역 학생 활동 결과물과 기념품을 전하고, 두 센터가 선물과 자료를 나눴습니다.</p></li>
   </ul>
   <div class="rv-photos">
-    <figure><a href="web/11_signing.jpg" target="_blank" rel="noopener"><img src="web/11_signing.jpg" alt="협약서에 서명하는 손" loading="lazy"></a><figcaption>업무협약서 서명</figcaption></figure>
-    <figure><a href="web/12_agreement_photo.jpg" target="_blank" rel="noopener"><img src="web/12_agreement_photo.jpg" alt="협약서를 들고 현수막 앞에 선 두 센터장" loading="lazy"></a><figcaption>협약서를 든 두 센터장</figcaption></figure>
-    <figure><a href="web/13_group_jeonbuk.jpg" target="_blank" rel="noopener"><img src="web/13_group_jeonbuk.jpg" alt="업무협약 체결식 현수막 앞 단체 사진" loading="lazy"></a><figcaption>체결식 단체 사진</figcaption></figure>
-    <figure><a href="web/14_meeting.jpg" target="_blank" rel="noopener"><img src="web/14_meeting.jpg" alt="두 센터의 사업 소개와 협력 이야기" loading="lazy"></a><figcaption>사업 소개와 협력 이야기</figcaption></figure>
-    <figure><a href="web/15_gift_exchange.jpg" target="_blank" rel="noopener"><img src="web/15_gift_exchange.jpg" alt="선물과 자료를 나누는 두 센터" loading="lazy"></a><figcaption>선물·자료 교환</figcaption></figure>
-    <figure><a href="web/10_jeonbuk_center_entrance.jpg" target="_blank" rel="noopener"><img src="web/10_jeonbuk_center_entrance.jpg" alt="전북생태관광육성지원센터 입구" loading="lazy"></a><figcaption>전북생태관광육성지원센터 입구</figcaption></figure>
+    <figure><a href="web/11_signing.jpg" class="rv-lb" target="_blank" rel="noopener"><img src="web/11_signing.jpg" alt="협약서에 서명하는 손" loading="lazy"></a><figcaption>업무협약서 서명</figcaption></figure>
+    <figure><a href="web/12_agreement_photo.jpg" class="rv-lb" target="_blank" rel="noopener"><img src="web/12_agreement_photo.jpg" alt="협약서를 들고 현수막 앞에 선 두 센터장" loading="lazy"></a><figcaption>협약서를 든 두 센터장</figcaption></figure>
+    <figure><a href="web/13_group_jeonbuk.jpg" class="rv-lb" target="_blank" rel="noopener"><img src="web/13_group_jeonbuk.jpg" alt="업무협약 체결식 현수막 앞 단체 사진" loading="lazy"></a><figcaption>체결식 단체 사진</figcaption></figure>
+    <figure><a href="web/14_meeting.jpg" class="rv-lb" target="_blank" rel="noopener"><img src="web/14_meeting.jpg" alt="두 센터의 사업 소개와 협력 이야기" loading="lazy"></a><figcaption>사업 소개와 협력 이야기</figcaption></figure>
+    <figure><a href="web/15_gift_exchange.jpg" class="rv-lb" target="_blank" rel="noopener"><img src="web/15_gift_exchange.jpg" alt="선물과 자료를 나누는 두 센터" loading="lazy"></a><figcaption>선물·자료 교환</figcaption></figure>
+    <figure><a href="web/10_jeonbuk_center_entrance.jpg" class="rv-lb" target="_blank" rel="noopener"><img src="web/10_jeonbuk_center_entrance.jpg" alt="전북생태관광육성지원센터 입구" loading="lazy"></a><figcaption>전북생태관광육성지원센터 입구</figcaption></figure>
   </div>
 </div></section>
 
@@ -221,17 +230,110 @@
 </div></section>
 
 <section class="alt"><div class="wrap">
-  <h2>1일차 사진</h2>
+  <h2>1일차 사진 · 11월 26일(목) 고창</h2>
   <p class="rv-cap">사진을 누르면 크게 보입니다. 공개를 원하지 않는 사진은 <a href="../../../contact.html">문의</a>로 알려 주세요.</p>
-  <div class="rv-photos">
-    <figure><a href="web/01_gochang_center.jpg" target="_blank" rel="noopener"><img src="web/01_gochang_center.jpg" alt="람사르고창갯벌센터 건물" loading="lazy"></a><figcaption>람사르고창갯벌센터</figcaption></figure>
-    <figure><a href="web/02_center_exhibit.jpg" target="_blank" rel="noopener"><img src="web/02_center_exhibit.jpg" alt="갯벌 생물을 보여 주는 갯벌센터 전시실 화면" loading="lazy"></a><figcaption>갯벌센터 전시실</figcaption></figure>
-    <figure><a href="web/03_tidalflat_boardwalk.jpg" target="_blank" rel="noopener"><img src="web/03_tidalflat_boardwalk.jpg" alt="고창갯벌 위로 길게 이어진 탐방로" loading="lazy"></a><figcaption>고창갯벌 탐방로</figcaption></figure>
-    <figure><a href="web/04_tidalflat_view.jpg" target="_blank" rel="noopener"><img src="web/04_tidalflat_view.jpg" alt="물이 빠진 고창갯벌 풍경" loading="lazy"></a><figcaption>물이 빠진 고창갯벌</figcaption></figure>
-    <figure><a href="web/05_ungok_reservoir.jpg" target="_blank" rel="noopener"><img src="web/05_ungok_reservoir.jpg" alt="나뭇가지 너머로 보이는 운곡 저수지와 물새" loading="lazy"></a><figcaption>운곡 저수지의 물새</figcaption></figure>
-    <figure><a href="web/06_ungok_bridge.jpg" target="_blank" rel="noopener"><img src="web/06_ungok_bridge.jpg" alt="운곡람사르습지 탐방로의 나무다리" loading="lazy"></a><figcaption>운곡람사르습지 탐방로</figcaption></figure>
-    <figure><a href="web/07_dolmen.jpg" target="_blank" rel="noopener"><img src="web/07_dolmen.jpg" alt="숲속의 큰 고인돌" loading="lazy"></a><figcaption>운곡 고인돌</figcaption></figure>
-    <figure><a href="web/08_group_ungok.jpg" target="_blank" rel="noopener"><img src="web/08_group_ungok.jpg" alt="운곡 람사르습지 표지석 앞 단체 사진" loading="lazy"></a><figcaption>운곡람사르습지 표지석 앞</figcaption></figure>
+  <h3 class="rv-gh">람사르고창갯벌센터 전시실</h3>
+  <div class="rv-photos rv-sm">
+    <figure><a href="web/01_gochang_center.jpg" class="rv-lb" target="_blank" rel="noopener"><img src="web/01_gochang_center.jpg" alt="람사르고창갯벌센터 건물" loading="lazy" decoding="async"></a><figcaption>람사르고창갯벌센터</figcaption></figure>
+    <figure><a href="web/02_center_exhibit.jpg" class="rv-lb" target="_blank" rel="noopener"><img src="web/02_center_exhibit.jpg" alt="갯벌 생물을 보여 주는 갯벌센터 전시실 화면" loading="lazy" decoding="async"></a><figcaption>갯벌센터 전시실</figcaption></figure>
+    <figure><a href="gallery/c1_01.jpg" class="rv-lb" target="_blank" rel="noopener"><img src="gallery/c1_01_t.jpg" alt="람사르고창갯벌센터 건물 정면" loading="lazy" decoding="async"></a><figcaption>람사르고창갯벌센터 건물</figcaption></figure>
+    <figure><a href="gallery/c1_02.jpg" class="rv-lb" target="_blank" rel="noopener"><img src="gallery/c1_02_t.jpg" alt="람사르고창갯벌센터 글씨가 걸린 안내데스크" loading="lazy" decoding="async"></a><figcaption>센터 안내데스크</figcaption></figure>
+    <figure><a href="gallery/c1_03.jpg" class="rv-lb" target="_blank" rel="noopener"><img src="gallery/c1_03_t.jpg" alt="갯벌 영상이 나오는 둥근 화면" loading="lazy" decoding="async"></a><figcaption>갯벌 영상관</figcaption></figure>
+    <figure><a href="gallery/c1_04.jpg" class="rv-lb" target="_blank" rel="noopener"><img src="gallery/c1_04_t.jpg" alt="고창갯벌 지형을 입체로 만든 벽면 모형" loading="lazy" decoding="async"></a><figcaption>갯벌 지형 모형</figcaption></figure>
+    <figure><a href="gallery/c1_05.jpg" class="rv-lb" target="_blank" rel="noopener"><img src="gallery/c1_05_t.jpg" alt="고창갯벌 생물 분포를 그린 벽 지도" loading="lazy" decoding="async"></a><figcaption>고창갯벌 생물 지도</figcaption></figure>
+    <figure><a href="gallery/c1_06.jpg" class="rv-lb" target="_blank" rel="noopener"><img src="gallery/c1_06_t.jpg" alt="철새 이동 경로를 그린 전시 지도" loading="lazy" decoding="async"></a><figcaption>철새 이동 경로 지도</figcaption></figure>
+    <figure><a href="gallery/c1_07.jpg" class="rv-lb" target="_blank" rel="noopener"><img src="gallery/c1_07_t.jpg" alt="유리 상자 안의 도요새 표본" loading="lazy" decoding="async"></a><figcaption>도요새 표본</figcaption></figure>
+    <figure><a href="gallery/c1_08.jpg" class="rv-lb" target="_blank" rel="noopener"><img src="gallery/c1_08_t.jpg" alt="액자에 담긴 새 날개 표본" loading="lazy" decoding="async"></a><figcaption>새 날개 표본</figcaption></figure>
+    <figure><a href="gallery/c1_09.jpg" class="rv-lb" target="_blank" rel="noopener"><img src="gallery/c1_09_t.jpg" alt="고창 황새를 소개하는 전시 벽" loading="lazy" decoding="async"></a><figcaption>황새 전시</figcaption></figure>
+    <figure><a href="gallery/c1_10.jpg" class="rv-lb" target="_blank" rel="noopener"><img src="gallery/c1_10_t.jpg" alt="갯벌 생물 표본이 놓인 탁자와 둘러보는 사람들" loading="lazy" decoding="async"></a><figcaption>갯벌 생물 표본 탁자</figcaption></figure>
+    <figure><a href="gallery/c1_11.jpg" class="rv-lb" target="_blank" rel="noopener"><img src="gallery/c1_11_t.jpg" alt="전시실에서 설명을 듣는 방문단" loading="lazy" decoding="async"></a><figcaption>직원의 전시 해설</figcaption></figure>
+    <figure><a href="gallery/c1_12.jpg" class="rv-lb" target="_blank" rel="noopener"><img src="gallery/c1_12_t.jpg" alt="갯벌 전기차 탐방 프로그램 안내판" loading="lazy" decoding="async"></a><figcaption>전기차 탐방 안내</figcaption></figure>
+  </div>
+  <h3 class="rv-gh">고창갯벌 탐방로</h3>
+  <div class="rv-photos rv-sm">
+    <figure><a href="web/03_tidalflat_boardwalk.jpg" class="rv-lb" target="_blank" rel="noopener"><img src="web/03_tidalflat_boardwalk.jpg" alt="고창갯벌 위로 길게 이어진 탐방로" loading="lazy" decoding="async"></a><figcaption>고창갯벌 탐방로</figcaption></figure>
+    <figure><a href="web/04_tidalflat_view.jpg" class="rv-lb" target="_blank" rel="noopener"><img src="web/04_tidalflat_view.jpg" alt="물이 빠진 고창갯벌 풍경" loading="lazy" decoding="async"></a><figcaption>물이 빠진 고창갯벌</figcaption></figure>
+    <figure><a href="gallery/c2_01.jpg" class="rv-lb" target="_blank" rel="noopener"><img src="gallery/c2_01_t.jpg" alt="갯벌 탐방로 끝에 선 탐방차와 건너편 산" loading="lazy" decoding="async"></a><figcaption>탐방로와 탐방차</figcaption></figure>
+    <figure><a href="gallery/c2_02.jpg" class="rv-lb" target="_blank" rel="noopener"><img src="gallery/c2_02_t.jpg" alt="염생 풀밭을 가로지르는 나무 탐방로" loading="lazy" decoding="async"></a><figcaption>갯벌 위 나무 탐방로</figcaption></figure>
+    <figure><a href="gallery/c2_03.jpg" class="rv-lb" target="_blank" rel="noopener"><img src="gallery/c2_03_t.jpg" alt="탐방로 계단을 내려가는 두 사람" loading="lazy" decoding="async"></a><figcaption>탐방로를 걷는 방문단</figcaption></figure>
+    <figure><a href="gallery/c2_04.jpg" class="rv-lb" target="_blank" rel="noopener"><img src="gallery/c2_04_t.jpg" alt="탐방로의 하얀 전망 구조물" loading="lazy" decoding="async"></a><figcaption>갯벌 전망 구조물</figcaption></figure>
+    <figure><a href="gallery/c2_05.jpg" class="rv-lb" target="_blank" rel="noopener"><img src="gallery/c2_05_t.jpg" alt="물이 빠져 드러난 넓은 고창갯벌" loading="lazy" decoding="async"></a><figcaption>물이 빠진 갯벌</figcaption></figure>
+    <figure><a href="gallery/c2_06.jpg" class="rv-lb" target="_blank" rel="noopener"><img src="gallery/c2_06_t.jpg" alt="멀리 갯벌 위를 달리는 차량" loading="lazy" decoding="async"></a><figcaption>갯벌 위 차량</figcaption></figure>
+    <figure><a href="gallery/c2_07.jpg" class="rv-lb" target="_blank" rel="noopener"><img src="gallery/c2_07_t.jpg" alt="작은 구멍이 가득한 갯벌 표면" loading="lazy" decoding="async"></a><figcaption>갯벌 표면</figcaption></figure>
+    <figure><a href="gallery/c2_08.jpg" class="rv-lb" target="_blank" rel="noopener"><img src="gallery/c2_08_t.jpg" alt="난간 너머로 보이는 갯벌과 하늘" loading="lazy" decoding="async"></a><figcaption>갯벌 앞 난간</figcaption></figure>
+  </div>
+  <h3 class="rv-gh">고창 운곡람사르습지 — 탐방열차와 습지 탐방로</h3>
+  <div class="rv-photos rv-sm">
+    <figure><a href="web/05_ungok_reservoir.jpg" class="rv-lb" target="_blank" rel="noopener"><img src="web/05_ungok_reservoir.jpg" alt="나뭇가지 너머로 보이는 운곡 저수지와 물새" loading="lazy" decoding="async"></a><figcaption>운곡 저수지의 물새</figcaption></figure>
+    <figure><a href="web/06_ungok_bridge.jpg" class="rv-lb" target="_blank" rel="noopener"><img src="web/06_ungok_bridge.jpg" alt="운곡람사르습지 탐방로의 나무다리" loading="lazy" decoding="async"></a><figcaption>운곡람사르습지 탐방로</figcaption></figure>
+    <figure><a href="gallery/c3_01.jpg" class="rv-lb" target="_blank" rel="noopener"><img src="gallery/c3_01_t.jpg" alt="운곡습지 탐방열차에 오르는 방문단" loading="lazy" decoding="async"></a><figcaption>탐방열차 타기</figcaption></figure>
+    <figure><a href="gallery/c3_02.jpg" class="rv-lb" target="_blank" rel="noopener"><img src="gallery/c3_02_t.jpg" alt="탐방열차 정류장의 캐릭터 조형물" loading="lazy" decoding="async"></a><figcaption>운곡습지 캐릭터 조형물</figcaption></figure>
+    <figure><a href="gallery/c3_03.jpg" class="rv-lb" target="_blank" rel="noopener"><img src="gallery/c3_03_t.jpg" alt="숲으로 둘러싸인 운곡저수지" loading="lazy" decoding="async"></a><figcaption>운곡저수지</figcaption></figure>
+    <figure><a href="gallery/c3_04.jpg" class="rv-lb" target="_blank" rel="noopener"><img src="gallery/c3_04_t.jpg" alt="운곡람사르습지 종합안내도 앞에서 해설을 듣는 방문단" loading="lazy" decoding="async"></a><figcaption>종합안내도 앞 해설</figcaption></figure>
+    <figure><a href="gallery/c3_05.jpg" class="rv-lb" target="_blank" rel="noopener"><img src="gallery/c3_05_t.jpg" alt="운곡람사르습지 생태공원 종합안내도" loading="lazy" decoding="async"></a><figcaption>운곡람사르습지 안내도</figcaption></figure>
+    <figure><a href="gallery/c3_06.jpg" class="rv-lb" target="_blank" rel="noopener"><img src="gallery/c3_06_t.jpg" alt="나무 사이로 흐르는 맑은 물길" loading="lazy" decoding="async"></a><figcaption>습지로 흘러드는 물길</figcaption></figure>
+    <figure><a href="gallery/c3_07.jpg" class="rv-lb" target="_blank" rel="noopener"><img src="gallery/c3_07_t.jpg" alt="자갈길 탐방로 이용 안내판" loading="lazy" decoding="async"></a><figcaption>자갈길 탐방로 안내</figcaption></figure>
+    <figure><a href="gallery/c3_08.jpg" class="rv-lb" target="_blank" rel="noopener"><img src="gallery/c3_08_t.jpg" alt="저수지 둘레 탐방로를 걷는 사람들" loading="lazy" decoding="async"></a><figcaption>저수지 둘레 탐방로</figcaption></figure>
+    <figure><a href="gallery/c3_09.jpg" class="rv-lb" target="_blank" rel="noopener"><img src="gallery/c3_09_t.jpg" alt="조류관찰대 입구" loading="lazy" decoding="async"></a><figcaption>조류관찰대</figcaption></figure>
+    <figure><a href="gallery/c3_10.jpg" class="rv-lb" target="_blank" rel="noopener"><img src="gallery/c3_10_t.jpg" alt="나뭇가지 너머 저수지 위의 물새" loading="lazy" decoding="async"></a><figcaption>저수지의 물새</figcaption></figure>
+    <figure><a href="gallery/c3_11.jpg" class="rv-lb" target="_blank" rel="noopener"><img src="gallery/c3_11_t.jpg" alt="소나무 사이로 보이는 운곡저수지" loading="lazy" decoding="async"></a><figcaption>조류관찰대에서 본 저수지</figcaption></figure>
+    <figure><a href="gallery/c3_12.jpg" class="rv-lb" target="_blank" rel="noopener"><img src="gallery/c3_12_t.jpg" alt="앙상한 가지에 맺힌 붉은 열매" loading="lazy" decoding="async"></a><figcaption>습지의 붉은 열매</figcaption></figure>
+    <figure><a href="gallery/c3_13.jpg" class="rv-lb" target="_blank" rel="noopener"><img src="gallery/c3_13_t.jpg" alt="낙엽 사이로 물이 고인 습지 숲" loading="lazy" decoding="async"></a><figcaption>물이 고인 습지 숲</figcaption></figure>
+    <figure><a href="gallery/c3_14.jpg" class="rv-lb" target="_blank" rel="noopener"><img src="gallery/c3_14_t.jpg" alt="습지 숲 옆길을 걷는 방문단" loading="lazy" decoding="async"></a><figcaption>습지 숲길을 걷는 방문단</figcaption></figure>
+    <figure><a href="gallery/c3_15.jpg" class="rv-lb" target="_blank" rel="noopener"><img src="gallery/c3_15_t.jpg" alt="낙엽 깔린 숲속 탐방로를 걷는 사람들" loading="lazy" decoding="async"></a><figcaption>숲속 탐방로</figcaption></figure>
+    <figure><a href="gallery/c3_16.jpg" class="rv-lb" target="_blank" rel="noopener"><img src="gallery/c3_16_t.jpg" alt="억새와 물웅덩이가 있는 습지" loading="lazy" decoding="async"></a><figcaption>억새가 핀 습지</figcaption></figure>
+    <figure><a href="gallery/c3_17.jpg" class="rv-lb" target="_blank" rel="noopener"><img src="gallery/c3_17_t.jpg" alt="탐방로에서 이야기를 나누는 세 사람" loading="lazy" decoding="async"></a><figcaption>탐방로에서 나누는 이야기</figcaption></figure>
+    <figure><a href="gallery/c3_18.jpg" class="rv-lb" target="_blank" rel="noopener"><img src="gallery/c3_18_t.jpg" alt="누런 풀밭 위 나무다리" loading="lazy" decoding="async"></a><figcaption>습지를 건너는 나무다리</figcaption></figure>
+    <figure><a href="gallery/c3_19.jpg" class="rv-lb" target="_blank" rel="noopener"><img src="gallery/c3_19_t.jpg" alt="나무에 매단 관찰 카메라" loading="lazy" decoding="async"></a><figcaption>숲속 관찰 카메라</figcaption></figure>
+    <figure><a href="gallery/c3_20.jpg" class="rv-lb" target="_blank" rel="noopener"><img src="gallery/c3_20_t.jpg" alt="물이 찬 습지를 가리키며 설명하는 생태안내인" loading="lazy" decoding="async"></a><figcaption>습지 앞 해설</figcaption></figure>
+    <figure><a href="gallery/c3_21.jpg" class="rv-lb" target="_blank" rel="noopener"><img src="gallery/c3_21_t.jpg" alt="물이 고인 습지와 나무들" loading="lazy" decoding="async"></a><figcaption>물이 고인 습지</figcaption></figure>
+    <figure><a href="gallery/c3_22.jpg" class="rv-lb" target="_blank" rel="noopener"><img src="gallery/c3_22_t.jpg" alt="숲속에 남은 이끼 낀 돌담" loading="lazy" decoding="async"></a><figcaption>이끼 낀 돌담</figcaption></figure>
+    <figure><a href="gallery/c3_23.jpg" class="rv-lb" target="_blank" rel="noopener"><img src="gallery/c3_23_t.jpg" alt="넓은 습지를 내려다보는 데크" loading="lazy" decoding="async"></a><figcaption>습지 전망 데크</figcaption></figure>
+    <figure><a href="gallery/c3_24.jpg" class="rv-lb" target="_blank" rel="noopener"><img src="gallery/c3_24_t.jpg" alt="산자락 아래 펼쳐진 습지" loading="lazy" decoding="async"></a><figcaption>산자락 아래 습지</figcaption></figure>
+    <figure><a href="gallery/c3_25.jpg" class="rv-lb" target="_blank" rel="noopener"><img src="gallery/c3_25_t.jpg" alt="안내판 옆에 선 생태안내인" loading="lazy" decoding="async"></a><figcaption>생태안내인</figcaption></figure>
+    <figure><a href="gallery/c3_26.jpg" class="rv-lb" target="_blank" rel="noopener"><img src="gallery/c3_26_t.jpg" alt="운곡습지의 멸종위기 야생생물 안내판" loading="lazy" decoding="async"></a><figcaption>멸종위기 야생생물 안내판</figcaption></figure>
+    <figure><a href="gallery/c3_27.jpg" class="rv-lb" target="_blank" rel="noopener"><img src="gallery/c3_27_t.jpg" alt="햇빛이 비치는 생태연못" loading="lazy" decoding="async"></a><figcaption>생태연못</figcaption></figure>
+    <figure><a href="gallery/c3_28.jpg" class="rv-lb" target="_blank" rel="noopener"><img src="gallery/c3_28_t.jpg" alt="물길 옆으로 핀 억새" loading="lazy" decoding="async"></a><figcaption>억새와 물길</figcaption></figure>
+  </div>
+  <h3 class="rv-gh">운곡 고인돌과 홍보관</h3>
+  <div class="rv-photos rv-sm">
+    <figure><a href="web/07_dolmen.jpg" class="rv-lb" target="_blank" rel="noopener"><img src="web/07_dolmen.jpg" alt="숲속의 큰 고인돌" loading="lazy" decoding="async"></a><figcaption>운곡 고인돌</figcaption></figure>
+    <figure><a href="web/08_group_ungok.jpg" class="rv-lb" target="_blank" rel="noopener"><img src="web/08_group_ungok.jpg" alt="운곡 람사르습지 표지석 앞 단체 사진" loading="lazy" decoding="async"></a><figcaption>운곡람사르습지 표지석 앞</figcaption></figure>
+    <figure><a href="gallery/c4_01.jpg" class="rv-lb" target="_blank" rel="noopener"><img src="gallery/c4_01_t.jpg" alt="고창운곡습지 보호지역 안내판" loading="lazy" decoding="async"></a><figcaption>고창운곡습지 보호지역 안내</figcaption></figure>
+    <figure><a href="gallery/c4_02.jpg" class="rv-lb" target="_blank" rel="noopener"><img src="gallery/c4_02_t.jpg" alt="낙엽 덮인 숲속의 고인돌" loading="lazy" decoding="async"></a><figcaption>숲속 고인돌</figcaption></figure>
+    <figure><a href="gallery/c4_03.jpg" class="rv-lb" target="_blank" rel="noopener"><img src="gallery/c4_03_t.jpg" alt="굄돌 위에 얹힌 고인돌 덮개돌" loading="lazy" decoding="async"></a><figcaption>굄돌 위 덮개돌</figcaption></figure>
+    <figure><a href="gallery/c4_04.jpg" class="rv-lb" target="_blank" rel="noopener"><img src="gallery/c4_04_t.jpg" alt="울타리 너머 커다란 바위" loading="lazy" decoding="async"></a><figcaption>탐방길의 큰 바위</figcaption></figure>
+    <figure><a href="gallery/c4_05.jpg" class="rv-lb" target="_blank" rel="noopener"><img src="gallery/c4_05_t.jpg" alt="소나무 숲 사이 돌길 끝의 고인돌" loading="lazy" decoding="async"></a><figcaption>소나무 숲 고인돌</figcaption></figure>
+    <figure><a href="gallery/c4_06.jpg" class="rv-lb" target="_blank" rel="noopener"><img src="gallery/c4_06_t.jpg" alt="붉게 물든 메타세쿼이아 숲" loading="lazy" decoding="async"></a><figcaption>메타세쿼이아 숲</figcaption></figure>
+    <figure><a href="gallery/c4_07.jpg" class="rv-lb" target="_blank" rel="noopener"><img src="gallery/c4_07_t.jpg" alt="물길에 비친 하늘과 붉은 숲" loading="lazy" decoding="async"></a><figcaption>물에 비친 가을 숲</figcaption></figure>
+    <figure><a href="gallery/c4_08.jpg" class="rv-lb" target="_blank" rel="noopener"><img src="gallery/c4_08_t.jpg" alt="숲 아래 자리한 생태공원 건물" loading="lazy" decoding="async"></a><figcaption>생태공원 건물</figcaption></figure>
+    <figure><a href="gallery/c4_09.jpg" class="rv-lb" target="_blank" rel="noopener"><img src="gallery/c4_09_t.jpg" alt="홍보관 앞 안내판" loading="lazy" decoding="async"></a><figcaption>홍보관 안내판</figcaption></figure>
+    <figure><a href="gallery/c4_10.jpg" class="rv-lb" target="_blank" rel="noopener"><img src="gallery/c4_10_t.jpg" alt="운곡람사르습지 표지석 앞의 방문단" loading="lazy" decoding="async"></a><figcaption>운곡람사르습지 표지석</figcaption></figure>
+  </div>
+</div></section>
+
+<section><div class="wrap">
+  <h2>2일차 사진 · 11월 27일(금) 전주</h2>
+  <p class="rv-cap">사진을 누르면 크게 보입니다. 공개를 원하지 않는 사진은 <a href="../../../contact.html">문의</a>로 알려 주세요.</p>
+  <h3 class="rv-gh">전북생태관광육성지원센터 — 협약식·사업 소개·선물 교환</h3>
+  <div class="rv-photos rv-sm">
+    <figure><a href="gallery/d2_01.jpg" class="rv-lb" target="_blank" rel="noopener"><img src="gallery/d2_01_t.jpg" alt="전북생태관광육성지원센터가 있는 건물 입구" loading="lazy" decoding="async"></a><figcaption>전북생태관광육성지원센터 건물</figcaption></figure>
+    <figure><a href="gallery/d2_02.jpg" class="rv-lb" target="_blank" rel="noopener"><img src="gallery/d2_02_t.jpg" alt="전북 생태관광 센터 입구 장식" loading="lazy" decoding="async"></a><figcaption>센터 입구</figcaption></figure>
+    <figure><a href="gallery/d2_03.jpg" class="rv-lb" target="_blank" rel="noopener"><img src="gallery/d2_03_t.jpg" alt="탁자 위에 펼친 생태관광 자료와 기념품" loading="lazy" decoding="async"></a><figcaption>탁자 위의 자료와 기념품</figcaption></figure>
+    <figure><a href="gallery/d2_04.jpg" class="rv-lb" target="_blank" rel="noopener"><img src="gallery/d2_04_t.jpg" alt="협약서를 앞에 두고 마주 앉은 두 센터장" loading="lazy" decoding="async"></a><figcaption>체결식 자리</figcaption></figure>
+    <figure><a href="gallery/d2_05.jpg" class="rv-lb" target="_blank" rel="noopener"><img src="gallery/d2_05_t.jpg" alt="협약서에 서명하는 손" loading="lazy" decoding="async"></a><figcaption>협약서 서명</figcaption></figure>
+    <figure><a href="gallery/d2_06.jpg" class="rv-lb" target="_blank" rel="noopener"><img src="gallery/d2_06_t.jpg" alt="서명한 협약서를 건네는 두 센터장" loading="lazy" decoding="async"></a><figcaption>협약서 교환</figcaption></figure>
+    <figure><a href="gallery/d2_07.jpg" class="rv-lb" target="_blank" rel="noopener"><img src="gallery/d2_07_t.jpg" alt="체결식 현수막 앞에서 협약서를 든 두 센터장" loading="lazy" decoding="async"></a><figcaption>협약서를 든 두 센터장</figcaption></figure>
+    <figure><a href="gallery/d2_08.jpg" class="rv-lb" target="_blank" rel="noopener"><img src="gallery/d2_08_t.jpg" alt="협약서를 들고 악수하는 두 센터장" loading="lazy" decoding="async"></a><figcaption>악수</figcaption></figure>
+    <figure><a href="gallery/d2_09.jpg" class="rv-lb" target="_blank" rel="noopener"><img src="gallery/d2_09_t.jpg" alt="체결식 현수막 앞 단체 사진" loading="lazy" decoding="async"></a><figcaption>체결식 단체 사진</figcaption></figure>
+    <figure><a href="gallery/d2_10.jpg" class="rv-lb" target="_blank" rel="noopener"><img src="gallery/d2_10_t.jpg" alt="자료를 앞에 두고 사업을 소개하는 모습" loading="lazy" decoding="async"></a><figcaption>사업 소개</figcaption></figure>
+    <figure><a href="gallery/d2_11.jpg" class="rv-lb" target="_blank" rel="noopener"><img src="gallery/d2_11_t.jpg" alt="나란히 앉아 사업 소개를 나누는 두 사람" loading="lazy" decoding="async"></a><figcaption>사업 소개를 듣는 자리</figcaption></figure>
+    <figure><a href="gallery/d2_12.jpg" class="rv-lb" target="_blank" rel="noopener"><img src="gallery/d2_12_t.jpg" alt="메모하며 듣는 직원" loading="lazy" decoding="async"></a><figcaption>이야기를 기록하는 직원</figcaption></figure>
+    <figure><a href="gallery/d2_13.jpg" class="rv-lb" target="_blank" rel="noopener"><img src="gallery/d2_13_t.jpg" alt="탁자 위 자료를 함께 보는 두 센터" loading="lazy" decoding="async"></a><figcaption>자료를 함께 보며</figcaption></figure>
+    <figure><a href="gallery/d2_14.jpg" class="rv-lb" target="_blank" rel="noopener"><img src="gallery/d2_14_t.jpg" alt="건네받은 자료를 살펴보는 모습" loading="lazy" decoding="async"></a><figcaption>자료 살펴보기</figcaption></figure>
+    <figure><a href="gallery/d2_15.jpg" class="rv-lb" target="_blank" rel="noopener"><img src="gallery/d2_15_t.jpg" alt="자료를 보며 이야기 나누는 직원들" loading="lazy" decoding="async"></a><figcaption>협력 이야기</figcaption></figure>
+    <figure><a href="gallery/d2_16.jpg" class="rv-lb" target="_blank" rel="noopener"><img src="gallery/d2_16_t.jpg" alt="선물 가방을 꺼내는 직원" loading="lazy" decoding="async"></a><figcaption>선물 준비</figcaption></figure>
+    <figure><a href="gallery/d2_17.jpg" class="rv-lb" target="_blank" rel="noopener"><img src="gallery/d2_17_t.jpg" alt="선물을 주고받는 두 센터" loading="lazy" decoding="async"></a><figcaption>선물·자료 교환</figcaption></figure>
   </div>
 </div></section>
 
@@ -270,5 +372,12 @@ document.getElementById('rvCopy').onclick=copy;
 document.getElementById('rvShare').onclick=function(){if(navigator.share)navigator.share({title:t,url:u}).catch(function(){});else copy()};})();
 </script>
 
+<div class="rv-lbx" id="rvLb" role="dialog" aria-modal="true" aria-label="사진 크게 보기"><button class="x" type="button" aria-label="닫기">×</button><button class="pv" type="button" aria-label="이전 사진">‹</button><img alt=""><p></p><button class="nx" type="button" aria-label="다음 사진">›</button></div>
+<script>(function(){var L=[].slice.call(document.querySelectorAll('a.rv-lb')),B=document.getElementById('rvLb'),I=B.querySelector('img'),P=B.querySelector('p'),k=0;
+function show(i){k=(i+L.length)%L.length;var a=L[k];I.src=a.getAttribute('href');I.alt=a.querySelector('img').alt;P.textContent=a.parentNode.querySelector('figcaption').textContent+' ('+(k+1)+'/'+L.length+')';B.classList.add('on');}
+L.forEach(function(a,i){a.addEventListener('click',function(e){e.preventDefault();show(i);});});
+B.querySelector('.x').onclick=function(){B.classList.remove('on');I.src='';};B.querySelector('.pv').onclick=function(){show(k-1)};B.querySelector('.nx').onclick=function(){show(k+1)};
+B.addEventListener('click',function(e){if(e.target===B){B.classList.remove('on');I.src='';}});
+document.addEventListener('keydown',function(e){if(!B.classList.contains('on'))return;if(e.key==='Escape'){B.classList.remove('on');}if(e.key==='ArrowLeft')show(k-1);if(e.key==='ArrowRight')show(k+1);});})();</script>
 </body>
 </html>
