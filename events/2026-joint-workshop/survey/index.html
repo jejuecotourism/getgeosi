@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="ko" data-root="../../../">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>합동워크숍 만족도 조사 | 제주 에코투어리즘</title>
+<meta name="description" content="2026 생태관광 합동워크숍 「생태관광인의 날」 만족도 조사입니다.">
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&family=Noto+Serif+KR:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../../shared/site.css">
+<style>
+.sv{max-width:760px;margin:0 auto}
+.sv fieldset{border:1px solid var(--line);border-radius:var(--r);background:var(--card);padding:18px 20px;margin:0 0 16px}
+.sv legend{font-weight:700;padding:0 6px}
+.sv .req{color:#A83A20}
+.sv label.o{display:flex;align-items:center;gap:10px;min-height:40px}
+.sv label.o input{width:20px;height:20px;flex:none}
+.sv textarea,.sv input[type=text]{width:100%;font:inherit;font-size:16px;padding:10px 12px;border:1px solid var(--line);border-radius:10px;background:#fff}
+.sv textarea{min-height:96px;margin-top:6px}
+.sv .scale{display:grid;grid-template-columns:repeat(5,1fr);gap:6px;margin:8px 0 14px}
+.sv .scale label{display:flex;flex-direction:column;align-items:center;gap:4px;padding:8px 2px;border:1px solid var(--line);border-radius:10px;font-size:.92rem;cursor:pointer}
+.sv .scale label:has(input:checked){border-color:var(--forest);background:#EEF5EC;font-weight:700}
+.sv .q{font-weight:500;margin-top:6px}
+.sv .hp{position:absolute;left:-9999px}
+.sv .msg{min-height:1.5em;margin:10px 0;font-weight:500}
+.sv .msg.bad{color:#A83A20}
+.sv .done{padding:28px 22px;border:2px solid var(--forest);border-radius:var(--r);background:#EEF5EC;text-align:center}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">본문 바로가기</a>
+<nav class="nav" aria-label="주 메뉴"><div class="wrap nav-in" style="position:relative">
+  <a class="brand" href="../../../index.html">제주 에코투어리즘<small>제주생태관광지원센터 행사와 기록</small></a>
+  <button class="menu-btn" aria-expanded="false" aria-label="메뉴 열기">메뉴</button>
+  <div class="menu">
+    <a href="../../../about.html">센터 소개</a>
+    <a href="../../../ecotourism.html">생태관광이란</a>
+    <div class="has-sub">
+      <a href="../../../work/index.html">하는 일</a>
+      <div class="sub">
+        <a href="../../../work/index.html#program">생태관광 프로그램</a>
+        <a href="../../../work/index.html#village">마을과 주민</a>
+        <a href="../../../work/index.html#people">교육과 사람</a>
+        <a href="../../../work/index.html#research">조사와 연구</a>
+        <a href="../../../work/index.html#network">알림과 협력</a>
+      </div>
+    </div>
+    <a href="../../../schedule.html">행사·사업</a>
+    <a href="../../../records.html">기록</a>
+    <a href="../../../news/">소식</a>
+    <a href="../../../contact.html">문의</a>
+  </div>
+</div></nav>
+<main id="main">
+
+<div class="page-head"><div class="wrap">
+  <p><a class="more" href="../">← 합동워크숍 안내</a></p>
+  <h1 style="margin-top:8px">합동워크숍 만족도 조사</h1>
+  <p class="lead">2026 생태관광 합동워크숍 「생태관광인의 날」에 참석해 주셔서 감사합니다. 워크숍 진행과 운영에 대한 의견을 다음 워크숍과 내년 생태관광 사업 준비에 반영하겠습니다. 3분 정도 걸립니다.</p>
+  <p>제주특별자치도 생태관광지원센터 · <span class="req">*</span> 표시는 필수 질문입니다.</p>
+</div></div>
+<section><div class="wrap sv">
+<div id="wait" class="done"><h2>12월 10일에 열립니다</h2><p>만족도 조사는 워크숍 당일인 2026년 12월 10일부터 참여할 수 있습니다.</p><p style="margin-top:14px"><a class="btn" href="../">합동워크숍 안내로 돌아가기</a></p></div>
+<div id="done" class="done" hidden><h2>제출되었습니다</h2><p>참여해 주셔서 감사합니다.</p><p style="margin-top:14px"><a class="btn" href="../">합동워크숍 안내로 돌아가기</a></p></div>
+<form id="f" novalidate hidden>
+  <fieldset><legend>소속은 어디입니까? <span class="req">*</span></legend><label class="o"><input type="radio" name="org" value="생태관광지역 마을 — 선흘1리" required> 생태관광지역 마을 — 선흘1리</label><label class="o"><input type="radio" name="org" value="생태관광지역 마을 — 평대리" required> 생태관광지역 마을 — 평대리</label><label class="o"><input type="radio" name="org" value="생태관광지역 마을 — 하례리" required> 생태관광지역 마을 — 하례리</label><label class="o"><input type="radio" name="org" value="생태관광지역 마을 — 저지리" required> 생태관광지역 마을 — 저지리</label><label class="o"><input type="radio" name="org" value="생태관광지역 마을 — 호근동" required> 생태관광지역 마을 — 호근동</label><label class="o"><input type="radio" name="org" value="생태관광지역 마을 — 수산2리" required> 생태관광지역 마을 — 수산2리</label><label class="o"><input type="radio" name="org" value="생태관광 프로그램 운영 단체·사업자" required> 생태관광 프로그램 운영 단체·사업자</label><label class="o"><input type="radio" name="org" value="제주특별자치도·제주시·서귀포시" required> 제주특별자치도·제주시·서귀포시</label><label class="o"><input type="radio" name="org" value="(사)제주생태관광협회" required> (사)제주생태관광협회</label><label class="o"><input type="radio" name="org" value="생태관광 전문가·학계" required> 생태관광 전문가·학계</label><label class="o"><input type="radio" name="org" value="기타" required> 기타 <input type="text" data-other="org" aria-label="기타 내용" style="flex:1"></label></fieldset>
+  <fieldset><legend>이전에 제주 생태관광 합동워크숍에 참석한 적이 있습니까? <span class="req">*</span></legend><label class="o"><input type="radio" name="before" value="처음 참석" required> 처음 참석</label><label class="o"><input type="radio" name="before" value="1~2회" required> 1~2회</label><label class="o"><input type="radio" name="before" value="3회 이상" required> 3회 이상</label></fieldset>
+  <fieldset><legend>만족도 (5점이 가장 높습니다)</legend>
+    <p class="q">워크숍 전반에 대한 만족도는 어떻습니까? <span class="req">*</span></p><div class="scale" role="radiogroup" aria-label="워크숍 전반에 대한 만족도는 어떻습니까?"><label><input type="radio" name="overall" value="5" required>5점</label><label><input type="radio" name="overall" value="4" required>4점</label><label><input type="radio" name="overall" value="3" required>3점</label><label><input type="radio" name="overall" value="2" required>2점</label><label><input type="radio" name="overall" value="1" required>1점</label></div>
+    <p class="q">프로그램 구성(개회·시상, 경과 보고, 발표, 퀴즈·경품 추첨)은 적절했습니까? <span class="req">*</span></p><div class="scale" role="radiogroup" aria-label="프로그램 구성(개회·시상, 경과 보고, 발표, 퀴즈·경품 추첨)은 적절했습니까?"><label><input type="radio" name="structure" value="5" required>5점</label><label><input type="radio" name="structure" value="4" required>4점</label><label><input type="radio" name="structure" value="3" required>3점</label><label><input type="radio" name="structure" value="2" required>2점</label><label><input type="radio" name="structure" value="1" required>1점</label></div>
+    <p class="q">발표(마을별 신규 개발 프로그램, 수산2리 생태관광지 지정 준비)는 도움이 되었습니까? <span class="req">*</span></p><div class="scale" role="radiogroup" aria-label="발표(마을별 신규 개발 프로그램, 수산2리 생태관광지 지정 준비)는 도움이 되었습니까?"><label><input type="radio" name="content" value="5" required>5점</label><label><input type="radio" name="content" value="4" required>4점</label><label><input type="radio" name="content" value="3" required>3점</label><label><input type="radio" name="content" value="2" required>2점</label><label><input type="radio" name="content" value="1" required>1점</label></div>
+    <p class="q">전체 시간과 순서별 시간 배분(마을별 발표 5분 등)은 적절했습니까? <span class="req">*</span></p><div class="scale" role="radiogroup" aria-label="전체 시간과 순서별 시간 배분(마을별 발표 5분 등)은 적절했습니까?"><label><input type="radio" name="time" value="5" required>5점</label><label><input type="radio" name="time" value="4" required>4점</label><label><input type="radio" name="time" value="3" required>3점</label><label><input type="radio" name="time" value="2" required>2점</label><label><input type="radio" name="time" value="1" required>1점</label></div>
+    <p class="q">장소와 운영(등록·기념품, 마을별 자리 배치, 진행 안내, 만찬)은 만족스러웠습니까? <span class="req">*</span></p><div class="scale" role="radiogroup" aria-label="장소와 운영(등록·기념품, 마을별 자리 배치, 진행 안내, 만찬)은 만족스러웠습니까?"><label><input type="radio" name="venue" value="5" required>5점</label><label><input type="radio" name="venue" value="4" required>4점</label><label><input type="radio" name="venue" value="3" required>3점</label><label><input type="radio" name="venue" value="2" required>2점</label><label><input type="radio" name="venue" value="1" required>1점</label></div>
+  </fieldset>
+  <fieldset><legend>가장 의미 있었던 순서를 모두 골라 주십시오.</legend><label class="o"><input type="checkbox" name="useful" value="개회식·시상식(표창)"> 개회식·시상식(표창)</label><label class="o"><input type="checkbox" name="useful" value="경과 보고(2026 제주생태관광주간과 행사 영상)"> 경과 보고(2026 제주생태관광주간과 행사 영상)</label><label class="o"><input type="checkbox" name="useful" value="센터 새 직원·참가 단체 소개"> 센터 새 직원·참가 단체 소개</label><label class="o"><input type="checkbox" name="useful" value="수산2리 생태관광지 지정 준비 과정 발표"> 수산2리 생태관광지 지정 준비 과정 발표</label><label class="o"><input type="checkbox" name="useful" value="마을별 신규 개발 프로그램 발표"> 마을별 신규 개발 프로그램 발표</label><label class="o"><input type="checkbox" name="useful" value="생태관광 퀴즈·경품 추첨"> 생태관광 퀴즈·경품 추첨</label><label class="o"><input type="checkbox" name="useful" value="만찬과 교류"> 만찬과 교류</label></fieldset>
+  <fieldset><legend>이번 워크숍에서 가장 좋았던 점은 무엇입니까?</legend><textarea name="best" maxlength="2000" aria-label="이번 워크숍에서 가장 좋았던 점은 무엇입니까?"></textarea></fieldset>
+  <fieldset><legend>운영과 관련하여 보완하거나 개선할 점은 무엇입니까?</legend><textarea name="improve" maxlength="2000" aria-label="운영과 관련하여 보완하거나 개선할 점은 무엇입니까?"></textarea></fieldset>
+  <fieldset><legend>내년 생태관광 사업이나 다음 워크숍에서 함께 다루었으면 하는 주제가 있습니까?</legend><textarea name="next_topic" maxlength="2000" aria-label="내년 생태관광 사업이나 다음 워크숍에서 함께 다루었으면 하는 주제가 있습니까?"></textarea></fieldset>
+  <fieldset><legend>다음 합동워크숍에도 참여하실 의향이 있습니까? <span class="req">*</span></legend><label class="o"><input type="radio" name="again" value="있다" required> 있다</label><label class="o"><input type="radio" name="again" value="없다" required> 없다</label><label class="o"><input type="radio" name="again" value="잘 모르겠다" required> 잘 모르겠다</label></fieldset>
+  <fieldset><legend>생태관광지원센터에 하고 싶은 말씀을 적어 주십시오.</legend><textarea name="message" maxlength="2000" aria-label="생태관광지원센터에 하고 싶은 말씀을 적어 주십시오."></textarea></fieldset>
+  <fieldset><legend>개인정보 수집·이용 동의 <span class="req">*</span></legend><p>본인은 「2026 생태관광 합동워크숍」 만족도 조사에 참여하며, 응답 내용(소속 포함)을 행사 결과 정리와 다음 행사 준비에 활용하는 데 동의합니다. 이름과 연락처는 받지 않습니다.</p><label class="o"><input type="checkbox" name="consent" value="동의함" required> 동의함</label></fieldset>
+  <input class="hp" type="text" name="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+  <p class="msg" id="msg" role="alert"></p>
+  <button class="btn" id="go" type="submit" style="border:0;cursor:pointer">제출하기</button>
+</form>
+</div></section>
+<script>
+(function(){
+  var URL_='https://script.google.com/macros/s/AKfycbyPl0F24k3x3vnggSwOdDilt4vDr3XAFvt7RdrLKK6C65nos_D_kxstgmWcdbJAdYD3yA/exec', KEY='workshop2026-survey-done', f=document.getElementById('f'), msg=document.getElementById('msg'), go=document.getElementById('go');
+  var OPEN=new Date('2026-12-10T00:00:00+09:00'), W=document.getElementById('wait');
+  if(/[?&]preview=1/.test(location.search)) OPEN=new Date(0);
+  function opened(){ if(new Date()>=OPEN){ W.hidden=true; f.hidden=false; return true; } return false; }
+  if(!opened()){ var iv=setInterval(function(){ if(opened()) clearInterval(iv); },30000); }
+  function done(){ W.hidden=true; f.hidden=true; document.getElementById('done').hidden=false; window.scrollTo(0,0); }
+  try{ if(localStorage.getItem(KEY)) done(); }catch(e){}
+  f.querySelectorAll('[data-other]').forEach(function(t){ t.addEventListener('input',function(){ var r=f.querySelector('input[name="'+t.dataset.other+'"][value="기타"]'); if(r) r.checked=true; }); });
+  f.addEventListener('submit',function(e){
+    e.preventDefault(); msg.className='msg'; msg.textContent='';
+    var req=["org", "before", "overall", "structure", "content", "time", "venue", "again", "consent"], a={}, d=new FormData(f);
+    d.forEach(function(v,k){ if(k.indexOf('data-')===0) return; a[k]=a[k]?a[k]+', '+v:v; });
+    f.querySelectorAll('[data-other]').forEach(function(t){ var n=t.dataset.other; if(a[n]==='기타'&&t.value.trim()) a[n]='기타: '+t.value.trim(); });
+    var miss=req.filter(function(k){return !a[k];});
+    if(miss.length){ msg.className='msg bad'; msg.textContent='필수 질문에 모두 답해 주세요.'; var el=f.querySelector('[name="'+miss[0]+'"]'); if(el) el.closest('fieldset').scrollIntoView({block:'center'}); return; }
+    var hp=a.hp; delete a.hp; go.disabled=true; go.textContent='보내는 중…';
+    fetch(URL_,{method:'POST',headers:{'Content-Type':'text/plain;charset=utf-8'},body:JSON.stringify({form:'workshop2026-survey',hp:hp,answers:a})}).then(function(r){return r.json();}).then(function(j){
+      if(j.notOpen){ f.hidden=true; W.hidden=false; go.disabled=false; go.textContent='제출하기'; window.scrollTo(0,0); return; } if(!j.ok) throw 0; try{localStorage.setItem(KEY,'1');}catch(e){} done();
+    }).catch(function(){ msg.className='msg bad'; msg.textContent='보내지 못했습니다. 잠시 뒤 다시 눌러 주세요.'; go.disabled=false; go.textContent='제출하기'; });
+  });
+})();
+</script>
+</main>
+<footer><div class="wrap">
+  <div class="foot">
+    <div>
+      <h3>제주생태관광지원센터</h3>
+      <p>제주특별자치도 조천읍 조함해안로 19, 1층<br>전화 <a href="tel:0647823253">064-782-3253</a> · 팩스 064-782-3263</p>
+    </div>
+    <div>
+      <h3>바로가기</h3>
+      <p><a href="../../../schedule.html">행사 일정</a><br><a href="../../../projects.html">진행 사업</a><br><a href="../../../records.html">기록</a><br><a href="../../../news/">소식</a><br><a href="../../../contact.html">문의</a></p>
+    </div>
+    <div>
+      <h3>관련 사이트</h3>
+      <p><a href="https://www.jeju.go.kr/ecotour/index.htm" rel="noopener">제주생태관광지원센터 공식 홈페이지</a><br><a href="https://www.jejuecotour.com/" rel="noopener">(사)제주생태관광협회</a></p>
+    </div>
+  </div>
+  <div class="foot-logos"><img src="../../../assets/logo_assoc.png" alt="(사)제주생태관광협회" class="lg-assoc"><img src="../../../assets/logo_center.png" alt="제주특별자치도 생태관광지원센터" class="lg-center"></div>
+  <p class="foot-note">이 사이트는 제주생태관광지원센터의 행사 안내와 기록을 위해 운영합니다. 센터의 공식 안내는 공식 홈페이지를 확인해 주세요. · 제작 : <a href="https://jejugrapher.com/" rel="noopener">제주그래퍼</a></p>
+</div></footer>
+<script src="../../../shared/site.js"></script>
+</body>
+</html>

@@ -37,6 +37,8 @@ dialog::backdrop{background:rgba(0,0,0,.4)}
 .stats{display:flex;flex-wrap:wrap;gap:10px;margin:10px 0}
 .stat{border:1px solid var(--line);border-radius:10px;padding:8px 14px;background:#FBF8F1}
 .stat b{display:block;font-size:1.2rem}
+.sr-box{border:1px solid var(--line);border-radius:12px;padding:14px 18px;margin:12px 0 18px;background:#FFFDF8}.sr-box h3{font-size:1rem;margin:18px 0 6px}
+table.sr{margin:4px 0}table.sr td,table.sr th{font-size:.88rem}.sr-t{padding-left:20px;margin:4px 0}.sr-t li{font-size:.92rem;margin:4px 0}
 .md{max-width:900px}.md h1{font-size:1.25rem}.md h2{font-size:1.15rem;margin-top:22px}.md h3{font-size:1.02rem}.md h4{font-size:.96rem;margin:16px 0 6px}
 .md p,.md li{font-size:.94rem}.md ul,.md ol{padding-left:22px;margin:6px 0}.md code{background:#F2EAD9;border-radius:4px;padding:0 4px;font-size:.88em}
 .md table{margin:8px 0}.md td,.md th{vertical-align:top;font-size:.88rem}.md hr{border:0;border-top:1px solid var(--line);margin:16px 0}
@@ -73,8 +75,8 @@ mark{background:#FFE58A;padding:0 1px}
 (function(){
 var API='https://script.google.com/macros/s/AKfycbyPl0F24k3x3vnggSwOdDilt4vDr3XAFvt7RdrLKK6C65nos_D_kxstgmWcdbJAdYD3yA/exec';
 var PAGES=[['index.html','홈'],['about.html','센터 소개'],['ecotourism.html','생태관광이란'],['work/index.html','하는 일'],['schedule.html','행사 일정'],['projects.html','진행 사업'],['records.html','기록'],['news/index.html','소식'],['contact.html','문의'],
-['events/2026-birding/index.html','탐조대회 안내'],['events/2026-birding/birds/index.html','탐조대회 새 정보'],['events/2026-birding/birds/changes/index.html','미니도감과 달라진 내용'],['events/2026-birding/survey/index.html','탐조대회 만족도 조사'],['events/2026-birding/record/index.html','탐조대회 기록'],['events/2026-11-jeonbuk-exchange/record/index.html','전북 교류방문 기록'],['events/2026-11-advisory-meeting/record/index.html','자문단 회의 기록'],['events/2026-11-gangwon-visit/record/index.html','강원 협의회 방문 기록'],['events/2026-11-marine-exhibition/record/index.html','해양생물 전시 기록'],['events/2026-11-stonepark/record/index.html','제주국제생태포럼 발표 기록'],
-['events/2026-autumn/index.html','2026 가을 생태관광주간'],['program.html','가을 생태관광주간 프로그램 상세 (27개 공통 페이지)'],['events/2026-summer/index.html','2026 여름 갯것이영화제'],['projects/ozori-book-plan/index.html','오조리 기획안'],['projects/ozori-review/index.html','오조리 채록 검수'],['projects/ozori-review/audio-check/index.html','오조리 원음 확인'],['projects/garosugil-map/index.html','가로수길 지도 시안'],['projects/gotjawal-oreum-report/index.html','곶자왈·오름 평가 보고'],['projects/gotjawal-oreum-report/responses/index.html','곶자왈·오름 평가지 개별 응답'],['projects/susan2-bat-character/index.html','수산2리 캐릭터 기획안'],['projects/jeonbuk-exchange-2026/index.html','전북 생태관광 교류방문'],['projects/joint-workshop-2026/index.html','2026 생태관광 합동워크숍'],['projects/marine-monitoring/index.html','해양생물 모니터링'],['projects/ozori-video/index.html','오조리 해설 자료집 영상 (책 QR 연결, 공개)']];
+['events/2026-birding/index.html','탐조대회 안내'],['events/2026-birding/birds/index.html','탐조대회 새 정보'],['events/2026-birding/birds/changes/index.html','미니도감과 달라진 내용'],['events/2026-birding/survey/index.html','탐조대회 만족도 조사'],['events/2026-joint-workshop/index.html','2026 생태관광 합동워크숍 안내'],['events/2026-joint-workshop/survey/index.html','합동워크숍 만족도 조사'],['events/2026-birding/record/index.html','탐조대회 기록'],['events/2026-11-jeonbuk-exchange/record/index.html','전북 교류방문 기록'],['events/2026-11-advisory-meeting/record/index.html','자문단 회의 기록'],['events/2026-11-gangwon-visit/record/index.html','강원 협의회 방문 기록'],['events/2026-11-marine-exhibition/record/index.html','해양생물 전시 기록'],['events/2026-11-stonepark/record/index.html','제주국제생태포럼 발표 기록'],
+['events/2026-autumn/index.html','2026 가을 생태관광주간'],['program.html','가을 생태관광주간 프로그램 상세 (27개 공통 페이지)'],['events/2026-summer/index.html','2026 여름 갯것이영화제'],['projects/ozori-book-plan/index.html','오조리 기획안'],['projects/ozori-review/index.html','오조리 채록 검수'],['projects/ozori-review/audio-check/index.html','오조리 원음 확인'],['projects/garosugil-map/index.html','가로수길 지도 시안'],['projects/gotjawal-oreum-report/index.html','곶자왈·오름 평가 보고'],['projects/gotjawal-oreum-report/responses/index.html','곶자왈·오름 평가지 개별 응답'],['projects/susan2-bat-character/index.html','수산2리 캐릭터 기획안'],['projects/jeonbuk-exchange-2026/index.html','전북 생태관광 교류방문'],['projects/marine-monitoring/index.html','해양생물 모니터링'],['projects/ozori-video/index.html','오조리 해설 자료집 영상 (책 QR 연결, 공개)']];
 var TABS=[['pages','페이지 공개·비밀번호'],['cards','카드 공개'],['survey','만족도 조사'],['contact','문의'],['report','새 정보 의견'],['log','일지'],['rpt','보고서'],['settings','설정']];
 var $=function(s){return document.querySelector(s)};
 var S=null; try{S=sessionStorage.getItem('adm')}catch(e){}
@@ -351,7 +353,28 @@ function vCards(){$('#view').innerHTML='<h2>카드 공개</h2><p class="note">�
     $('#cl').querySelectorAll('[data-f]').forEach(function(b){b.onclick=function(){if(needGH())return;b.disabled=true;toast('저장하는 중…',60000);api({action:'cardSet',file:b.dataset.f,key:b.dataset.k,field:b.dataset.field,on:!!b.dataset.on}).then(function(){toast('저장했습니다. 1~2분 뒤 반영됩니다.',7000);setTimeout(vCards,2500)}).catch(function(e){toast(e.message,8000);b.disabled=false})}})
   }).catch(function(e){$('#cl').textContent='불러오지 못했습니다: '+e.message})}
 /* 만족도 조사: 행사 목록에서 행사를 눌러 봅니다. 행사와 양식은 data/events.js 의 survey 값으로 잇습니다 */
-var SURVEY_STATS={'birding2026-survey':{counts:[11,12]}};
+var SURVEY_STATS={'birding2026-survey':{counts:[11,12]},
+  /* 합동워크숍(2026-12-11): 열 번호는 서버 heads 순서(0 = 제출 시각) */
+  'workshop2026-survey':{report:true,scale:[3,4,5,6,7],counts:[1,2,12],multi:[8],texts:[9,10,11,13]}};
+/* 문항별 집계 표. rows = [[구분, 문항, 보기·값, 응답 수, 비율·평균]] — 표 복사(한글·엑셀에 붙여넣기)와 CSV 에 같이 씁니다 */
+function surveyReport(cfg,h,r){var N=r.length,T=[],pc=function(n,d){return d?(n*100/d).toFixed(1)+'%':'-'},html='';
+  var tb=function(head,body){return '<table class="sr"><thead><tr>'+head.map(function(x){return '<th>'+esc(x)+'</th>'}).join('')+'</tr></thead><tbody>'+body.map(function(x){return '<tr>'+x.map(function(v){return '<td>'+esc(v)+'</td>'}).join('')+'</tr>'}).join('')+'</tbody></table>'};
+  var b=[];(cfg.scale||[]).forEach(function(c){var d=[0,0,0,0,0,0],s=0,n=0;r.forEach(function(x){var v=Number(x[c]);if(String(x[c]).trim()!==''&&v>=1&&v<=5){d[v]++;s+=v;n++}});var av=n?(s/n).toFixed(2):'-';
+    b.push([h[c],n,av,d[5],d[4],d[3],d[2],d[1]]);T.push(['5점 척도',h[c],'평균',n,av]);for(var k=5;k>=1;k--)T.push(['5점 척도',h[c],k+'점',d[k],pc(d[k],n)])});
+  if(b.length)html+='<h3>5점 척도 (5 매우 그렇다 ~ 1 전혀 아니다)</h3>'+tb(['문항','응답','평균','5','4','3','2','1'],b);
+  var tally=function(c,split){var m={},n=0;r.forEach(function(x){var v=String(x[c]==null?'':x[c]).trim();if(!v)return;n++;(split?v.split(', '):[v]).forEach(function(o){o=o.trim();if(o)m[o]=(m[o]||0)+1})});return {m:m,n:n}};
+  var opt=function(list,split,kind){list.forEach(function(c){var t=tally(c,split),ks=Object.keys(t.m).sort(function(a,b){return t.m[b]-t.m[a]});
+    html+='<h3>'+esc(h[c])+(split?' (여러 개 고름, 응답자 '+t.n+'명 기준)':'')+'</h3>'+tb(['보기','응답 수','비율'],ks.map(function(k){T.push([kind,h[c],k,t.m[k],pc(t.m[k],t.n)]);return [k,t.m[k],pc(t.m[k],t.n)]}))})};
+  opt(cfg.counts||[],false,'단일 선택');opt(cfg.multi||[],true,'복수 선택');
+  (cfg.texts||[]).forEach(function(c){var a=r.filter(function(x){return String(x[c]==null?'':x[c]).trim()!==''});
+    html+='<h3>'+esc(h[c])+' ('+a.length+'건)</h3>'+(a.length?'<ul class="sr-t">'+a.map(function(x){T.push(['서술형',h[c],String(x[1]||''),String(x[c]).replace(/^'/,''),'']);return '<li>'+esc(String(x[c]).replace(/^'/,''))+' <span class="note">— '+esc(x[1])+'</span></li>'}).join('')+'</ul>':'<p class="note">없음</p>')});
+  surveyReport.T=[['구분','문항','보기·값','응답 수','비율·평균']].concat(T);
+  return '<div class="sr-box"><h3 style="margin-top:0">문항별 집계 — 응답 '+N+'건</h3><p class="note">결과보고서에 넣을 때: 「집계 표 복사」를 누르고 한글·엑셀에 붙여 넣거나, CSV로 내려받습니다. 공개 페이지에는 올라가지 않습니다.</p><p><button class="btn" id="srCopy">집계 표 복사</button> <button class="btn" id="srCsv">집계 CSV 내려받기</button></p>'+html+'</div>'}
+function surveyReportBind(form){if(!$('#srCopy'))return;var T=surveyReport.T;
+  $('#srCopy').onclick=function(){var tsv=T.map(function(x){return x.map(function(v){return String(v).replace(/[\t\r\n]+/g,' ')}).join('\t')}).join('\n'),htm='<table border="1">'+T.map(function(x,i){return '<tr>'+x.map(function(v){return (i?'<td>':'<th>')+esc(v)+(i?'</td>':'</th>')}).join('')+'</tr>'}).join('')+'</table>';
+    var done=function(){toast('집계 표를 복사했습니다. 한글·엑셀에 붙여 넣으세요.')};
+    if(window.ClipboardItem&&navigator.clipboard&&navigator.clipboard.write)navigator.clipboard.write([new ClipboardItem({'text/plain':new Blob([tsv],{type:'text/plain'}),'text/html':new Blob([htm],{type:'text/html'})})]).then(done,function(){navigator.clipboard.writeText(tsv).then(done)});else navigator.clipboard.writeText(tsv).then(done)};
+  $('#srCsv').onclick=function(){var q=function(v){return '"'+String(v).replace(/"/g,'""')+'"'};var c='﻿'+T.map(function(x){return x.map(q).join(',')}).join('\r\n');var a=document.createElement('a');a.href=URL.createObjectURL(new Blob([c],{type:'text/csv;charset=utf-8'}));a.download=form+'_집계.csv';a.click()}}
 function vSurveys(id){$('#view').innerHTML='<h2>만족도 조사</h2><p class="note">행사 이름을 누르면 그 행사의 응답을 봅니다.</p><div id="sl">불러오는 중…</div>';
   fetch('/data/events.js?t='+Date.now(),{cache:'no-store'}).then(function(r){return r.text()}).then(function(t){
     var ev=new Function(t+';return EVENTS')().sort(function(a,b){return a.start<b.start?1:-1});
@@ -364,7 +387,7 @@ function vSurveys(id){$('#view').innerHTML='<h2>만족도 조사</h2><p class="n
     $('#sl').querySelectorAll('[data-ev]').forEach(function(b){b.onclick=function(){openSurvey(ev[+b.dataset.ev])}})
   }).catch(function(e){$('#sl').textContent='불러오지 못했습니다: '+e.message})}
 function openSurvey(e){location.hash='survey/'+e.id;vList(e.survey,e.title+' 만족도 조사',function(){location.hash='survey';vSurveys()},true,e)}
-function surveyStats(form,h,r){if(!r.length)return '';var cfg=SURVEY_STATS[form]||{},nums=[];
+function surveyStats(form,h,r){if(!r.length)return '';var cfg=SURVEY_STATS[form]||{},nums=[];if(cfg.report)return surveyReport(cfg,h,r);
   h.forEach(function(k,c){if(!c)return;var v=r.map(function(x){return x[c]}).filter(function(x){return String(x).trim()!==''});if(v.length&&v.every(function(x){return !isNaN(Number(x))}))nums.push(c)});
   var html=nums.length?'<div class="stats">'+nums.map(function(c){var s=0,n=0;r.forEach(function(x){if(String(x[c]).trim()!==''){s+=Number(x[c]);n++}});return '<div class="stat"><b>'+(s/n).toFixed(2)+'</b>'+esc(h[c])+'</div>'}).join('')+'</div>':'';
   var cnt=function(c){var m={};r.forEach(function(x){m[x[c]]=(m[x[c]]||0)+1});return esc(h[c])+': '+esc(Object.keys(m).map(function(k){return k+' '+m[k]}).join(' · '))};
@@ -375,7 +398,7 @@ function vList(form,title,back,isSurvey,ev){$('#view').innerHTML=(back?'<p><butt
     if(j.opens)html+='<p class="note">조사 오픈: '+esc(j.opens.replace('T',' ').replace(':00+09:00',''))+'</p>';
     if(isSurvey)html+=surveyStats(form,h,r);
     html+=r.length?'<table><thead><tr><th>내려받기</th>'+h.map(function(x){return '<th>'+esc(x)+'</th>'}).join('')+'</tr></thead><tbody>'+r.map(function(x,ri){return '<tr><td><button class="btn" data-dl="'+ri+'">받기</button></td>'+x.map(function(v){return '<td>'+esc(v)+'</td>'}).join('')+'</tr>'}).join('')+'</tbody></table>':'<p class="note">아직 들어온 내용이 없습니다.</p>';
-    $('#ls').innerHTML=html;$('#re').onclick=function(){vList(form,title,back,isSurvey,ev)};
+    $('#ls').innerHTML=html;if(isSurvey)surveyReportBind(form);$('#re').onclick=function(){vList(form,title,back,isSurvey,ev)};
     if($('#sd'))$('#sd').onclick=function(){toast('저장하는 중…',60000);api({action:'syncDrive',form:form}).then(function(x){toast('새로 저장 '+x.made+'건, 전체 '+x.total+'건입니다.',7000)}).catch(function(e){toast(e.message,8000)})};
     var save=function(name,type,c){var a=document.createElement('a');a.href=URL.createObjectURL(new Blob([c],{type:type}));a.download=name;a.click()};
     $('#ls').querySelectorAll('[data-dl]').forEach(function(b){b.onclick=function(){var x=r[+b.dataset.dl];save(form+'_'+String(x[0]).replace(/[^0-9]/g,'')+'.txt','text/plain;charset=utf-8','\ufeff'+h.map(function(k,i){return k+': '+x[i]}).join('\r\n')+'\r\n')}});
